@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: Helvetica, Arial, sans-serif; background: #f6f1e1; margin: 0; padding: 20px; }
+  .card { max-width: 650px; margin: auto; background: white; border-radius: 14px; padding: 24px;
+          box-shadow: 0 3px 12px rgba(0,0,0,.1); text-align: center; }
+  .progress { color: #888; font-size: 14px; }
+  h2 { font-size: 21px; }
+  .option { display: block; width: 100%; margin: 8px 0; padding: 12px; font-size: 16px;
+            border: 2px solid #ddd; border-radius: 10px; background: white; cursor: pointer; }
+  .option:hover { border-color: #888; }
+  .correct { background: #d4f5d4; border-color: #3a9a3a; }
+  .wrong { background: #fbd5d5; border-color: #c0392b; }
+  #explain { margin-top: 14px; font-size: 15px; color: #333; }
+  #next { margin-top: 14px; padding: 10px 22px; font-size: 16px; border: none; border-radius: 8px;
+          background: #222; color: white; cursor: pointer; display: none; }
+  .big { font-size: 48px; }
+</style>
+</head>
+<body>
+<div class="card" id="card"></div>
+
+<script>
+// ✏️ EDIT YOUR QUESTIONS HERE
+// answer = position of the correct option (0 = first, 1 = second, ...)
+const questions = [
+  {
+    q: "How do researchers measure a country's happiness?",
+    options: ["Counting how often people smile",
+              "Asking people to rate their life from 0 to 10",
+              "Measuring how much people spend on fun",
+              "Tracking social media posts"],
+    answer: 1,
+    explain: "The World Happiness Report asks about 1,000 people per country to rate their life on a 0–10 scale, then averages the answers."
+  },
+  {
+    q: "Which of these is NOT one of the six factors used to explain happiness?",
+    options: ["Social support", "Freedom to make life choices", " Weather", "Generosity"],
+    answer: 2,
+    explain: "Weather isn't one of them! The six factors are GDP per person, social support, healthy life expectancy, freedom, generosity, and low corruption."
+  },
+  {
+    q: "Which two factors explain the most about why countries differ in happiness?",
+    options: ["Generosity and weather", "GDP per person and social support",
+              "Population size and religion", "Tourism and corruption"],
+    answer: 1,
+    explain: "Income and having people to count on are the biggest contributors, followed by healthy life expectancy."
+  },
+  {
+    q: "True or false: richer countries are always happier.",
+    options: ["True", "False"],
+    answer: 1,
+    explain: "Richer countries tend to be happier, but there are many exceptions. Costa Rica, for example, is much happier than its income predicts."
+  }
+];
+
+let current = 0;
+let score = 0;
+const card = document.getElementById("card");
+
+function showQuestion() {
+  const item = questions[current];
+  let html = `<div class="progress">Question ${current + 1} of ${questions.length}</div>`;
+  html += `<h2>${item.q}</h2>`;
+  item.options.forEach((opt, i) => {
+    html += `<button class="option" onclick="choose(${i})">${opt}</button>`;
+  });
+  html += `<div id="explain"></div><button id="next" onclick="nextQuestion()">Next ➜</button>`;
+  card.innerHTML = html;
+}
+
+function choose(i) {
+  const item = questions[current];
+  const buttons = document.querySelectorAll(".option");
+  buttons.forEach(b => b.disabled = true);            // only one try
+  buttons[item.answer].classList.add("correct");      // always show the right answer
+  if (i === item.answer) {
+    score++;
+    document.getElementById("explain").innerHTML = "✅ <b>Correct!</b> " + item.explain;
+  } else {
+    buttons[i].classList.add("wrong");
+    document.getElementById("explain").innerHTML = "❌ <b>Not quite.</b> " + item.explain;
+  }
+  document.getElementById("next").style.display = "inline-block";
+}
+
+function nextQuestion() {
+  current++;
+  if (current < questions.length) {
+    showQuestion();
+  } else {
+    showResult();
+  }
+}
+
+function showResult() {
+  let emoji = score === questions.length ? "🏆" : score >= questions.length / 2 ? "😊" : "🤔";
+  card.innerHTML = `
+    <div class="big">${emoji}</div>
+    <h2>You got ${score} out of ${questions.length}!</h2>
+    <p>Scroll down to see what the data says about happiness.</p>
+    <button id="next" style="display:inline-block" onclick="restart()">Play again</button>`;
+}
+
+function restart() {
+  current = 0;
+  score = 0;
+  showQuestion();
+}
+
+showQuestion();
+</script>
+</body>
+</html>
