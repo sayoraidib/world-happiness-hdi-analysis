@@ -32,12 +32,14 @@ Since HDI and the Happiness Score are similar on different levels, we wanted to 
 
 To understand this relationship, we conducted a correlation analysis between these two indices and recorded it as a scatterplot that shows the correlation over the years. We can see that throughout the years, the Pearson correlation coefficient between HDI and Happiness Index was high and positive, around 0.80.
 
-- The correlation line 
+- The correlation line
+![Correlation between HDI and Happiness](hdi_happiness_correlation.png)
 
 
 Even though this correlation is strong, we cannot imply that development causes more happiness, which is why we want to further investigate this relationship. We were curious to see whether this relationship holds within groups of similar income level countries? That is why we wanted to break it down by income level. 
 
 - By income level
+![Correlation by Income Group](hdi_happiness_income.png)
 
 Now, we can see that the relationship changes if we compare countries with different income levels. From the further analysis, we can see that the richer countries tend to score higher on both HDI and Happiness Score. Upper- and middle- income countries show no relationship at all. Once countries reach a similar level of income, higher HDI does not immediately mean higher happiness. 
 
@@ -58,14 +60,16 @@ I chose this approach because the threshold reflects the actual distribution of 
 
 The map reveals noticeable geographical patterns. Eastern Europe experienced considerable improvements, while several countries in Sub-Saharan Africa and the Middle East experienced declines. Interestingly, even within the same region, countries can experience very different changes. This suggests that geographical location alone cannot fully explain changes in happiness.
 
-
-<!-- repeat for Q3–Q6 -->
-
 ## Q3: Is the happiness gap shrinking?
 
 We were curious to see whether the happiness gap between the happiest and the least happy country changed and how. Therefore, we created a fan-shaped diagram, where the line in the middle shows the average happiness score, and the light blue area shows the range of happiness scores reported by all countries. The darker blue area in the middle is 50% of the countries (25th to 75th percentile of happiness score). We can see that the gap is widening in the first diagram, but we notice that the gap became wider after 2020, so we wanted to further investigate our dataset. 
 
+![Happiness Gap With and Without Outliers](happiness_gap_comparison.png)
+
 We discovered that Afghanistan was an outlier in our data, as after the Taliban came to power in 2021, the living standards significantly decreased, which skewed our results. Therefore, we created another diagram by removing data from Afghanistan, so that we can see if there have been any changes in the happiness gap. The second visualization shows that the happiness gap is actually shrinking, as countries that were less happy are becoming happier, meaning living standards are increasing.   
+
+![Happiness Gap With and Without Outliers](happiness_gap_without_outliers.png)
+
 
 However, it is still important to acknowledge that the sharpest decline comes from  countries where political instability, financial crisis, and internal conflicts, such as Afghanistan, Ukraine, and Lebanon. It is important to keep these contexts in mind when looking at the global data and talking about happiness and development. 
 
@@ -82,6 +86,8 @@ Lastly, GDP per capita, life expectancy, and internet access are the three stron
 ## Q5: Which countries  are happier (or less happy) than their development predicts? 
 
 We wanted to test whether we can predict happiness based on development and see how accurately our predictions would be. We used each country's HDI to predict how happy it "should" be, then compared that prediction with how happy its people actually say they are. 
+
+![Expected vs Actual Happiness](expected_actual_happiness.png)
 
 Seven of the ten countries that beat their prediction by the most are in Latin America (Guatemala, Costa Rica, El Salvador, Nicaragua, Mexico, Belize and Suriname). Despite not having a high HDI, their happiness comes close to that of wealthier nations, which can be explained by stronger social network systems and non-measurable factors.  
 
