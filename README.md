@@ -1,6 +1,7 @@
 # World Happiness and Human Development
 
 **Authors:** Sayora Idibekova and Sol Tran
+
 **Course:** CS 215 – Introduction to Data Science  
 **Whitman College | Fall 2026**
 
