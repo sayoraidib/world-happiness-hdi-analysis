@@ -59,6 +59,9 @@ However, it is still important to acknowledge that the sharpest decline comes fr
 
 ## Q5: Which countries  are happier (or less happy) than their development predicts? 
 
+
+
+
 ## Q6: Does a country's level of happiness predict the stability of its happiness over time?
 
 ## Test yourself
