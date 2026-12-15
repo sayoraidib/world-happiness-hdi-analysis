@@ -27,8 +27,19 @@ For happiness score group by income group, the low income countries suggests low
 
 ## Q1: What is the relationship between HDI and Happiness Index?
 
-*One or two sentences on what the chart shows.*
 
+Since HDI and the Happiness Score are similar on different levels, we wanted to understand whether there is any relationship between them. We hypothesize that countries with a higher Human Development Index will have a higher happiness score, and most of the countries with higher happiness levels will be high-income countries. 
+
+To understand this relationship, we conducted a correlation analysis between these two indices and recorded it as a scatterplot that shows the correlation over the years. We can see that throughout the years, the Pearson correlation coefficient between HDI and Happiness Index was high and positive, around 0.80.
+
+- The correlation line 
+
+
+Even though this correlation is strong, we cannot imply that development causes more happiness, which is why we want to further investigate this relationship. We were curious to see whether this relationship holds within groups of similar income level countries? That is why we wanted to break it down by income level. 
+
+- By income level
+
+Now, we can see that the relationship changes if we compare countries with different income levels. From the further analysis, we can see that the richer countries tend to score higher on both HDI and Happiness Score. Upper- and middle- income countries show no relationship at all. Once countries reach a similar level of income, higher HDI does not immediately mean higher happiness. 
 ## Q2: Which countries are becoming happier and which ones are becoming worse?
 
 
