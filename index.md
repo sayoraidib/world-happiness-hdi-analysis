@@ -40,6 +40,7 @@ Even though this correlation is strong, we cannot imply that development causes 
 - By income level
 
 Now, we can see that the relationship changes if we compare countries with different income levels. From the further analysis, we can see that the richer countries tend to score higher on both HDI and Happiness Score. Upper- and middle- income countries show no relationship at all. Once countries reach a similar level of income, higher HDI does not immediately mean higher happiness. 
+
 ## Q2: Which countries are becoming happier and which ones are becoming worse?
 
 
@@ -47,6 +48,12 @@ Now, we can see that the relationship changes if we compare countries with diffe
 <!-- repeat for Q3–Q6 -->
 
 ## Q3: Is the happiness gap shrinking?
+
+We were curious to see whether the happiness gap between the happiest and the least happy country changed and how. Therefore, we created a fan-shaped diagram, where the line in the middle shows the average happiness score, and the light blue area shows the range of happiness scores reported by all countries. The darker blue area in the middle is 50% of the countries (25th to 75th percentile of happiness score). We can see that the gap is widening in the first diagram, but we notice that the gap became wider after 2020, so we wanted to further investigate our dataset. 
+
+We discovered that Afghanistan was an outlier in our data, as after the Taliban came to power in 2021, the living standards significantly decreased, which skewed our results. Therefore, we created another diagram by removing data from Afghanistan, so that we can see if there have been any changes in the happiness gap. The second visualization shows that the happiness gap is actually shrinking, as countries that were less happy are becoming happier, meaning living standards are increasing.   
+
+However, it is still important to acknowledge that the sharpest decline comes from  countries where political instability, financial crisis, and internal conflicts, such as Afghanistan, Ukraine, and Lebanon. It is important to keep these contexts in mind when looking at the global data and talking about happiness and development. 
 
 ## Q4: What factors associated with happiness and human development for countries? 
 
