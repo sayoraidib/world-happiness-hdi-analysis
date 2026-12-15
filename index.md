@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-<iframe src="globe_game (5).html" width="100%" height="700" frameborder="0"></iframe>
+
 ---
 layout: default
 title: World Happiness & Human Development
@@ -15,8 +15,8 @@ There are different ways to measure how well a country is performing and what ne
 
 One of the indices that came as a result to oppose only measuring the monetary aspects of a country is the Happiness Index, which is a self-reported survey where people rank how happy they are from 0-10, given how they feel about human well-being and social support rather than only relying on GDP. Another indicator that challenges the idea of measuring only economic indicators is the Human Development Index (HDI) measured by UNDP, which includes life expectancy, average schooling years, and gross national income per capita. They measure different things, but they share a common goal: collecting data on happiness and development to understand how people live in specific countries, what areas of public life they do well in, and where they need improvement. As Economics students, Sol and I have been taught how to use economic data and understand it to interpret the conditions of different countries; often, HDI and the Happiness Index stay outside of the picture. Therefore, we wanted to move away from purely economic data and explore different indices and discover the story behind them and how well they reveal the living standards in different countries. 
 
-## Explore the globe
-<iframe src="globe_game.html" width="100%" height="700" style="border:0"></iframe>
+## Now that you got an idea of how happiness is measured, what do you think is the happiest country in the world? Give it a try :) 
+<iframe src="globe_game (5).html" width="100%" height="700" frameborder="0"></iframe>
 
 ## Explanatory Data Anlysis
 We are firstly explore the data patterns by looking at the happiness across geographical regions and happiness across income group. For the happiness score across the regions, it showed that the following area tend to be happier with less variations, including North America. In the other hand, other parts that grouped by using geographically explored a wide range in the distribution, including Middle East, North Africa, Afghanistan, Pakistan, etc... 
