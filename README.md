@@ -18,9 +18,9 @@ Visit our [project website](https://sayoraidib.github.io/world-happiness-hdi-ana
 
 ## Data Sources
 
-- [World Happiness Report](https://worldhappiness.report/)
+- [World Happiness Report](https://ourworldindata.org/grapher/happiness-cantril-ladder?tab=map&country=OWID_WRL~OWID_EUR~OWID_ASI~OWID_AFR&time=2025)
 - [World Bank Data360](https://data360.worldbank.org/)
-- [UNDP Human Development Reports](https://hdr.undp.org/data-center)
+- [UNDP Human Development Reports](https://ourworldindata.org/grapher/human-development-index)
 
 ## Repository Contents
 
