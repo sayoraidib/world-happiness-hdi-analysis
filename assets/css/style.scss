@@ -31,3 +31,18 @@ img {
   color: #6b6a66;
   margin-bottom: 2.5rem;
 }
+
+/* Fade-in on scroll */
+.js-reveal .main-content > * {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.js-reveal .main-content > *.is-visible {
+  opacity: 1;
+  transform: none;
+}
+/* Respect people who turn off animations */
+@media (prefers-reduced-motion: reduce) {
+  .js-reveal .main-content > * { opacity: 1; transform: none; transition: none; }
+}
