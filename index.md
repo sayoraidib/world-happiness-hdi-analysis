@@ -139,9 +139,5 @@ We have used in-class lectures, practice notebook coding form CS-215 Class. We s
 ## Test yourself
 <iframe src="quiz.html" width="100%" height="600" style="border:0"></iframe>
 
-## Data & code
-- [Cleaning notebook](Final_Project_Cleaning.ipynb)
-- [Questions 1, 5, 6](Questions_1,5,6.ipynb)
-- [Questions 2, 3, 4](Q2,3,4.ipynb)
-- [Dataset (CSV)](world_data.csv)
+Created by Sayora Idibekova and Sol Tran
 
