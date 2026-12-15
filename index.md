@@ -48,13 +48,13 @@ Because happiness is not constant over time and the improvements in the global l
 
 <iframe src="top_10_countries.html" width="100%" height="650" style="border:0"></iframe>
 
-We are then looking at the horizontal bar graph for the top countries that become happier and less happy by using increase (>0), decrease (<0), and no change (=0). The horizontal bar graph shows the 10 countries with the largest improvements and the 10 with the largest declines. Serbia (+1.878), Bulgaria (+1.722), and Kosovo (+1.688) experienced the greatest improvements, while Afghanistan (−2.594), Zimbabwe (−1.481), and Venezuela (−1.283) experienced the greatest declines. One interesting thing is that most countries with the largest improvements are located in Eastern Europe. This makes me curious about whether changes in happiness follow broader geographical patterns rather than occurring independently across countries.
+We are then looking at the horizontal bar graph for the top countries that become happier and less happy by using increase (>0), decrease (<0), and no change (=0). The horizontal bar graph shows the 10 countries with the largest improvements and the 10 with the largest declines. Serbia (+1.878), Bulgaria (+1.722), and Kosovo (+1.688) experienced the greatest improvements, while Afghanistan (−2.594), Zimbabwe (−1.481), and Venezuela (−1.283) experienced the greatest declines. One interesting thing is that most countries with the largest improvements are located in Eastern Europe. This makes us curious about whether changes in happiness follow broader geographical patterns rather than occurring independently across countries.
 
-Before examining geographical patterns, I wanted to distinguish substantial changes from relatively small fluctuations. A country whose happiness increased by only 0.01 points should not necessarily be considered happier in a meaningful way. Therefore, I chose half of the sample standard deviation of happiness changes as my threshold, which resulted in a value of 0.356 points.
+Before examining geographical patterns, we wanted to distinguish substantial changes from relatively small fluctuations. A country whose happiness increased by only 0.01 points should not necessarily be considered happier in a meaningful way. Therefore, we chose half of the sample standard deviation of happiness changes as my threshold, which resulted in a value of 0.356 points.
 - Happier: Change greater than 0.356.
 - Unhappier: Change below −0.356.
 - Small change: Change between −0.356 and 0.356.
-I chose this approach because the threshold reflects the actual distribution of my data rather than selecting an arbitrary fixed number. However, this is a descriptive classification and does not establish statistical significance. Later, among 142 countries, 54 countries are happier, 59 countries are small change, and 29 countries are unhappier.
+We chose this approach because the threshold reflects the actual distribution of our data rather than selecting an arbitrary fixed number. However, this is a descriptive classification and does not establish statistical significance. Later, among 142 countries, 54 countries are happier, 59 countries are small change, and 29 countries are unhappier.
 
 <iframe src="happiness_over_time.html" width="100%" height="600" style="border:0"></iframe>
 
@@ -74,12 +74,13 @@ We discovered that Afghanistan was an outlier in our data, as after the Taliban 
 However, it is still important to acknowledge that the sharpest decline comes from  countries where political instability, financial crisis, and internal conflicts, such as Afghanistan, Ukraine, and Lebanon. It is important to keep these contexts in mind when looking at the global data and talking about happiness and development. 
 
 ## Q4: What factors associated with happiness and human development for countries? 
-Next, I compare 15 socioeconomic indicators with both happiness and HDI. Looking at the distribution above, I decided to perform transformation for my data. GDP per capita is log transformed to allow for diminishing returns and reduce skew. CO₂ emissions and unemployment use log1p, which accommodates zero values. Inflation uses the inverse hyperbolic sine transformation (arcsinh), which can accommodate negative values as well as large positive values.
+Next, we compare 15 socioeconomic indicators with both happiness and HDI. Looking at the distribution above, we decided to perform transformation for my data. GDP per capita is log transformed to allow for diminishing returns and reduce skew. CO₂ emissions and unemployment use log1p, which accommodates zero values. Inflation uses the inverse hyperbolic sine transformation (arcsinh), which can accommodate negative values as well as large positive values.
 
 ![Correlation with Happiness and HDI](correlation_happiness_hdi.png)
 
 Life expectancy (0.75), internet access (0.74), education (0.73), and corruption control (0.68) are strongly positively associated with happiness. Inflation (−0.25) and income inequality measured by Gini (−0.19) have weaker negative associations.
-Interestingly,log GDP per capita is strongly associated with happiness (r = 0.80) and HDI (r = 0.95), whereas GDP growth (r = −0.05 with happiness) and GDP per capita growth (r = 0.03) have very weak associations. It can suggest that the countries with higher GDP per capita can be happier, countries with higher GDP per capita tend to be happier, but faster-growing economies are not necessarily happier.
+Interestingly,log GDP per capita is strongly associated with happiness (r = 0.80) and HDI (r = 0.95), whereas GDP growth (r = −0.05 with happiness) and GDP per capita growth (r = 0.03) have very weak associations. 
+It can suggest that the countries with higher GDP per capita can be happier, countries with higher GDP per capita tend to be happier, but faster-growing economies are not necessarily happier.
 
 Lastly, GDP per capita, life expectancy, and internet access are the three strongest positive correlates of happiness and also rank among the strongest for HDI (internet access and education both round to 0.87 for HDI). However, these relationships are descriptive: they do not show that increasing any particular indicator would cause an increase in happiness.
 
@@ -95,17 +96,43 @@ At the other end, many of the countries that fall furthest short, including Afgh
 
 
 ## Q6: Does a country's level of happiness predict the stability of its happiness over time?
-After identifying a negative relationship between average happiness and volatility, I wanted to explore whether average happiness could be used to predict how much a country's happiness fluctuates over time. For this, I learn and use pd.qcut() to divide countries into four approximately equal-sized groups according to their average happiness. The mean volatility falls consistently across the four groups: 0.1768, 0.1473, 0.1239, and 0.0750. The lowest-happiness group experiences about 2.36 times the average annual fluctuation of the highest-happiness group. This suggests that happiness inequality may extend beyond levels of happiness to the stability of well-being.
+After identifying a negative relationship between average happiness and volatility, we wanted to explore whether average happiness could be used to predict how much a country's happiness fluctuates over time. For this, we learn and use pd.qcut() to divide countries into four approximately equal-sized groups according to their average happiness. The mean volatility falls consistently across the four groups: 0.1768, 0.1473, 0.1239, and 0.0750. The lowest-happiness group experiences about 2.36 times the average annual fluctuation of the highest-happiness group. This suggests that happiness inequality may extend beyond levels of happiness to the stability of well-being.
 
 ![Happiness Volatility Across Happiness Groups](happiness_volatility_boxplot.png)
 
-I then compare a simple linear model with a quadratic model. The quadratic term increases R² only from 0.3113 to 0.3169, and adjusted R² from 0.3069 to 0.3081. The linear model has a lower BIC (−443.8812 compared with −440.1194), which favors the simpler model when accounting for complexity. I therefore select simple linear regression.
+We then compare a simple linear model with a quadratic model. The quadratic term increases R² only from 0.3113 to 0.3169, and adjusted R² from 0.3069 to 0.3081. The linear model has a lower BIC (−443.8812 compared with −440.1194), which favors the simpler model when accounting for complexity. I therefore select simple linear regression.
 
 ![Predicting Happiness Volatility](happiness_volatility_regression.png)
 
 The regression model explains 31.13% of the variation in happiness volatility with statistically significant p-value <0.001. For every one point increase in average happiness, the predicted annual volatility decreases by 0.0352 points.
 
 Overall, happier countries tend to experience more stable happiness. In particular, the least happy quartile has about 2.36 times the average annual fluctuation of the happiest quartile.However, average happiness alone is not a strong predictor of volatility, as approximately 69% of the variation remains unexplained. Other socioeconomic and political factors may also contribute to happiness stability. Furthermore, the model has not been tested on unseen data, so its predictive accuracy remains uncertain. 
+
+## Limitations
+Our analysis has several limitations. First, correlation does not imply causation, so we cannot conclude that one socioeconomic factor directly causes greater happiness. Second, not all countries have complete data for every year, which may affect our comparisons. Happiness is also subjective and may be influenced by cultural differences. Lastly, our analysis covers only 2012–2025, and a longer time period could help us better understand long-term patterns.
+
+## Things that we learnt
+Throughout this project, we learned how to create new visualizations, including dumbbell charts, fan charts, and interactive geographical maps. We also learned how to use pd.qcut() to divide data into quartiles and apply data transformations such as log, log1p, and arcsinh. Lastly, we explored linear and quadratic regression using statsmodels in Python and compared models using R-squared and BIC.
+
+## What we would do differently
+If we had more time, we would investigate the relationships beyond correlation and explore additional factors that might explain differences in happiness. We would also explore better approaches to handling missing data and outliers, particularly countries like Afghanistan, without losing important information. Lastly, we would evaluate our regression models using unseen data and create more interactive visualizations that allow users to explore the dataset independently.
+
+## Data Sources and Citation
+World Happiness Report. “WHR Dashboard.” World Happiness Report, Gallup Analytics, https://data.worldhappiness.report/map.
+
+United Nations Development Programme. “Human Development Index (HDI).” Human Development Reports, https://hdr.undp.org/data-center/human-development-index.
+
+The World Bank Group. “API.” World Bank Data360, https://data360.worldbank.org/en/api.
+
+Our World in Data. “Happiness and Life Satisfaction.” Our World in Data, https://ourworldindata.org/happiness-and-life-satisfaction.
+
+Our World in Data. “Human Development Index (HDI).” Our World in Data, https://ourworldindata.org/human-development-index.
+
+Yin, Remi, et al. “Life Satisfaction and the Human Development Index Across the World.” Journal of Cross-Cultural Psychology, vol. 54, no. 2, 2023, pp. 269–282. https://doi.org/10.1177/00220221211044784.
+
+## Another Sources
+We have used in-class lectures, practice notebook coding form CS-215 Class. We seek help from Data Fellow at the Center for Data Discovery in Penrose Library. Lastly, we also seek help from AI through out the project including debugging Python code and learn how to create HTML components for our GitHub website. We take responsibility for all the final turn-in content and making the final decisions for all the steps.
+
 ## Test yourself
 <iframe src="quiz.html" width="100%" height="600" style="border:0"></iframe>
 
