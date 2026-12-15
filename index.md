@@ -3,12 +3,25 @@ layout: default
 title: Home
 ---
 
+<script>
+  document.documentElement.classList.add('js-reveal');
+  document.addEventListener('DOMContentLoaded', function () {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.main-content > *').forEach(function (el) {
+      io.observe(el);
+    });
+  });
+</script>
 
-
-
-
-
-
+---
+---
 
 
 # World Happiness and Human Development
