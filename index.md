@@ -21,8 +21,11 @@ One of the indices that came as a result to oppose only measuring the monetary a
 ## Explanatory Data Anlysis
 For our project, we collected data from two main sources: the World Bank, from which we selected 15 socioeconomic indicators, and Our World in Data, which we obtained happiness scores from the World Happiness Report and the Human Development Index (HDI) from UNDP. Using the data cleaning and merging techniques we learned in class, we created a final dataset covering 2012–2025, with 218 economies, 3,051 rows, and 22 columns. It is important to note that the 218 economies represent entities classified by the World Bank, including countries and territories, rather than exclusively independent countries. Since some economies have incomplete data, we excluded observations with missing or insufficient information depending on each research question to ensure more meaningful and reliable comparisons in some questions.
 
+![Happiness across geographical regions](eda_1.png)
+
 Our analysis then shows noticeable differences in both happiness levels and their distributions across regions. Some regions, particularly North America, tend to have higher happiness scores with relatively little variation. In contrast, regions such as the Middle East, North Africa, Afghanistan, and Pakistan exhibit a much wider distribution of happiness scores. This suggests that countries within the same geographical region do not necessarily experience similar levels of well-being.
 
+![Happiness across income groups](eda_2.png)
 For happiness score group by income group, the low income countries suggests lower happiness score while the high income countries experiences higher happiness score. However, the overlapping distributions might suggest that income alone does not determine happiness, and other economic and social factors may also play an important role.
 
 ## Q1: What is the relationship between HDI and Happiness Index?
