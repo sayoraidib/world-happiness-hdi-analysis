@@ -42,7 +42,17 @@ Even though this correlation is strong, we cannot imply that development causes 
 Now, we can see that the relationship changes if we compare countries with different income levels. From the further analysis, we can see that the richer countries tend to score higher on both HDI and Happiness Score. Upper- and middle- income countries show no relationship at all. Once countries reach a similar level of income, higher HDI does not immediately mean higher happiness. 
 
 ## Q2: Which countries are becoming happier and which ones are becoming worse?
+Because happiness is not constant over time and the improvements in the global living standards do not necessarily mean that every country is becoming happier so we want to examine how happiness has changed across countries between 2012 and 2025, identify countries with largest improvements and largest declines. To make the comparison consistent, we only include countries with reported scores in both years and drop the countries that did not have the scores for this two years.
 
+We are then looking at the horizontal bar graph for the top countries that become happier and less happy by using increase (>0), decrease (<0), and no change (=0). The horizontal bar graph shows the 10 countries with the largest improvements and the 10 with the largest declines. Serbia (+1.878), Bulgaria (+1.722), and Kosovo (+1.688) experienced the greatest improvements, while Afghanistan (−2.594), Zimbabwe (−1.481), and Venezuela (−1.283) experienced the greatest declines. One interesting thing is that most countries with the largest improvements are located in Eastern Europe. This makes me curious about whether changes in happiness follow broader geographical patterns rather than occurring independently across countries.
+
+Before examining geographical patterns, I wanted to distinguish substantial changes from relatively small fluctuations. A country whose happiness increased by only 0.01 points should not necessarily be considered happier in a meaningful way. Therefore, I chose half of the sample standard deviation of happiness changes as my threshold, which resulted in a value of 0.356 points.
+- Happier: Change greater than 0.356.
+- Unhappier: Change below −0.356.
+- Small change: Change between −0.356 and 0.356.
+I chose this approach because the threshold reflects the actual distribution of my data rather than selecting an arbitrary fixed number. However, this is a descriptive classification and does not establish statistical significance. Later, among 142 countries, 54 countries are happier, 59 countries are small change, and 29 countries are unhappier.
+
+The map reveals noticeable geographical patterns. Eastern Europe experienced considerable improvements, while several countries in Sub-Saharan Africa and the Middle East experienced declines. Interestingly, even within the same region, countries can experience very different changes. This suggests that geographical location alone cannot fully explain changes in happiness.
 
 
 <!-- repeat for Q3–Q6 -->
@@ -56,6 +66,12 @@ We discovered that Afghanistan was an outlier in our data, as after the Taliban 
 However, it is still important to acknowledge that the sharpest decline comes from  countries where political instability, financial crisis, and internal conflicts, such as Afghanistan, Ukraine, and Lebanon. It is important to keep these contexts in mind when looking at the global data and talking about happiness and development. 
 
 ## Q4: What factors associated with happiness and human development for countries? 
+Next, I compare 15 socioeconomic indicators with both happiness and HDI. Looking at the distribution above, I decided to perform transformation for my data. GDP per capita is log transformed to allow for diminishing returns and reduce skew. CO₂ emissions and unemployment use log1p, which accommodates zero values. Inflation uses the inverse hyperbolic sine transformation (arcsinh), which can accommodate negative values as well as large positive values.
+
+Life expectancy (0.75), internet access (0.74), education (0.73), and corruption control (0.68) are strongly positively associated with happiness. Inflation (−0.25) and income inequality measured by Gini (−0.19) have weaker negative associations.
+Interestingly,log GDP per capita is strongly associated with happiness (r = 0.80) and HDI (r = 0.95), whereas GDP growth (r = −0.05 with happiness) and GDP per capita growth (r = 0.03) have very weak associations. It can suggest that the countries with higher GDP per capita can be happier, countries with higher GDP per capita tend to be happier, but faster-growing economies are not necessarily happier.
+
+Lastly, we want to show the scatterplot for the log GDP per capita, life expectancy, and internet access are the three strongest positive correlates of happiness and also rank among the strongest for HDI (internet access and education both round to 0.87 for HDI). However, these relationships are descriptive: they do not show that increasing any particular indicator would cause an increase in happiness.
 
 ## Q5: Which countries  are happier (or less happy) than their development predicts? 
 
@@ -63,7 +79,13 @@ However, it is still important to acknowledge that the sharpest decline comes fr
 
 
 ## Q6: Does a country's level of happiness predict the stability of its happiness over time?
+After identifying a negative relationship between average happiness and volatility, I wanted to explore whether average happiness could be used to predict how much a country's happiness fluctuates over time.
 
+I compare a simple linear model with a quadratic model, drawing on the model-selection approach I learned in MATH 248. The quadratic term increases R² only from 0.3113 to 0.3169, and adjusted R² from 0.3069 to 0.3081. The linear model has a lower BIC (−443.8812 compared with −440.1194), which favors the simpler model when accounting for complexity. I therefore select simple linear regression.
+
+The regression model explains 31.13% of the variation in happiness volatility with statistically significant p-value <0.001. For every one point increase in average happiness, the predicted annual volatility decreases by 0.0352 points.
+
+Overall, happier countries tend to experience more stable happiness. In particular, the least happy quartile has about 2.36 times the average annual fluctuation of the happiest quartile.However, average happiness alone is not a strong predictor of volatility, as approximately 69% of the variation remains unexplained. Other socioeconomic and political factors may also contribute to happiness stability. Furthermore, the model has not been tested on unseen data, so its predictive accuracy remains uncertain. 
 ## Test yourself
 <iframe src="quiz.html" width="100%" height="600" style="border:0"></iframe>
 
