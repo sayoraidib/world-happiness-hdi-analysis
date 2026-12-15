@@ -4,10 +4,6 @@ title: Home
 ---
 
 
----
-layout: default
-title: World Happiness & Human Development
----
 
 # World Happiness and Human Development
 
