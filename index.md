@@ -5,6 +5,12 @@ title: Home
 
 
 
+
+
+
+
+
+
 # World Happiness and Human Development
 
 There are different ways to measure how well a country is performing and what needs to change. Therefore, different organizations created distinct indicators to record changes in a country. For example, there is GDP, which measures the value of all final goods and services produced within a country over a specific time period, usually a year. So, GDP tells us how much a country produces, but not how people are living. Therefore, there have been a variety of indices created to address that gap and find a way to collect data to show a bigger picture. 
