@@ -75,7 +75,11 @@ Lastly, we want to show the scatterplot for the log GDP per capita, life expecta
 
 ## Q5: Which countries  are happier (or less happy) than their development predicts? 
 
+We wanted to test whether we can predict happiness based on development and see how accurately our predictions would be. We used each country's HDI to predict how happy it "should" be, then compared that prediction with how happy its people actually say they are. 
 
+Seven of the ten countries that beat their prediction by the most are in Latin America (Guatemala, Costa Rica, El Salvador, Nicaragua, Mexico, Belize and Suriname). Despite not having a high HDI, their happiness comes close to that of wealthier nations, which can be explained by stronger social network systems and non-measurable factors.  
+
+At the other end, many of the countries that fall furthest short, including Afghanistan, Syria, Ukraine, Lebanon, and Sri Lanka, went through war or economic collapse during these years. Development scores change slowly, but how people feel about their lives can drop quickly in a crisis situation. These factors show that there are still some factors that data alone cannot capture, but they still have an impact on the way people perceive happiness. 
 
 
 ## Q6: Does a country's level of happiness predict the stability of its happiness over time?
