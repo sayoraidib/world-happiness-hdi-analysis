@@ -16,12 +16,17 @@ A short intro: what question you asked, what data you used, who you are.
 ## Explore the globe
 <iframe src="globe_game.html" width="100%" height="700" style="border:0"></iframe>
 
+## Explanatory Data Anlysis
+We are firstly explore the data patterns by looking at the happiness across geographical regions and happiness across income group. For the happiness score across the regions, it showed that the following area tend to be happier with less variations, including North America. In the other hand, other parts that grouped by using geographically explored a wide range in the distribution, including Middle East, North Africa, Afghanistan, Pakistan, etc... 
+For happiness score group by income group, the low income countries suggests lower happiness score while the high income countries experiences higher happiness score. However, the overlapping distributions might suggest that income alone does not determine happiness, and other economic and social factors may also play an important role.
+
 ## Q1: What is the relationship between HDI and Happiness Index?
-![Happiness vs HDI scatter](charts/q1_happiness_vs_hdi.png)
+
 *One or two sentences on what the chart shows.*
 
 ## Q2: Which countries are becoming happier and which ones are becoming worse?
-<iframe src="charts/q2_chart.html" width="100%" height="550" style="border:0"></iframe>
+
+
 
 <!-- repeat for Q3–Q6 -->
 
