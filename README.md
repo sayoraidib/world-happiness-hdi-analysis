@@ -51,9 +51,9 @@ To reproduce our work, download the datasets from the `Clean Data` folder and op
 
 ## Individual Contributions
 
-**Sayora Idibekova:** Research questions 1, 3, and 5, including data analysis, visualizations, and interpretation.
+**Sayora Idibekova:** Globe Visualization quiz, Game Quiz, Research questions 1, 3, and 5, including data analysis, visualizations, and interpretation.
 
-**Sol Tran:** Research questions 2, 4, and 6, including data analysis, statistical methods, visualizations, and interpretation.
+**Sol Tran:** Cleaning Original Dataset, Research questions 2, 4, and 6, including data analysis, statistical methods, visualizations, and interpretation, EDA.
 
 
 ## Acknowledgments
