@@ -26,7 +26,7 @@ gd.on('plotly_click', function(e) {
   var p = e.points[0];
   var msg = document.getElementById('msg');
   if (p.location === 'FIN') {
-    msg.innerHTML = '🎉 Correct! <b>' + p.text + '</b> is the happiest country (score 7.76)!';
+    msg.innerHTML = ' Waohh! You are so cool! <b>' + p.text + '</b> is the happiest country (score 7.76)!';
   } else {
     msg.innerHTML = 'You picked <b>' + p.text + '</b> (rank #' + p.customdata[1] +
                     ' of 162). The happiest is <b>Finland</b>!';
